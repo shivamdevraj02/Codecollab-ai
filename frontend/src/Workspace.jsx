@@ -119,7 +119,7 @@ export default function Workspace() {
     setItems(next.map(x => ({...x}))); setActive(first); setTabs(first ? [first] : []); setFolder(''); setDialog(null); setNotice('Checkpoint restored. Previous state saved as a checkpoint.');
   }
   return <main className={'workspace ' + (light ? 'workspace-light' : '')}>
-    <header className="ws-top"><Link to="/dashboard" onClick={e => { if (!window.confirm('Leave this local session? Export your project first to keep it.')) e.preventDefault(); }}>← Dashboard</Link><strong>Local workspace</strong><span className="ws-indicator">● Local session</span>
+    <header className="ws-top"><Link to="/dashboard">← Dashboard</Link><strong>Local workspace</strong><span className="ws-indicator">● Local session</span>
       <div className="ws-tools"><button onClick={() => upload.current.click()}>Import</button><input ref={upload} type="file" accept=".json,application/json" hidden onChange={importProject}/>
       <button onClick={() => download('codecollab-project.json', JSON.stringify(items,null,2), 'application/json')}>Export project</button></div></header>
     <div className="ws-main">
@@ -159,5 +159,6 @@ export default function Workspace() {
     </form></div>}
   </main>;
 }
+
 
 

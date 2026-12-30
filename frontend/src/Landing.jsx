@@ -42,19 +42,14 @@ function EditorPreview() {
     <div className="preview-foot"><span>● &nbsp; Workspace preview</span><span>JavaScript</span></div>
   </div>;
 }
-export default function Landing() {
+export default function Landing({user}) {
   return <div className="landing">
-    <nav className="land-nav wrap">
-      <Link to="/" className="brand"><span className="brand-icon"><Icon name="mark" size={20}/></span>CodeCollab <span className="brand-ai">AI</span></Link>
-      <div className="nav-links"><a href="#features">Features</a><a href="#how">How it works</a><a href="#stack">Tech stack</a></div>
-      <div className="nav-actions"><Link to="/login">Log in</Link><Link className="land-btn primary" to="/register">Get started <Icon name="arrow" size={16}/></Link></div>
-    </nav>
-    <main>
+<main>
       <section className="hero wrap">
         <div className="hero-copy"><div className="eyebrow"><Icon name="spark" size={15}/> Collaborative coding workspace</div>
           <h1>Code Together.<br/><span>Build Together.</span></h1>
           <p>A real-time collaborative coding workspace powered by AI. Write, run, debug, and build together from anywhere.</p>
-          <div className="hero-actions"><Link className="land-btn primary" to="/register">Start coding <Icon name="arrow" size={17}/></Link><a className="land-btn secondary" href="#features">Explore features</a></div>
+          <div className="hero-actions"><Link className="land-btn primary" to={user ? "/dashboard" : "/register"}>Start coding <Icon name="arrow" size={17}/></Link><a className="land-btn secondary" href="#features">Explore features</a></div>
         </div>
         <EditorPreview/>
       </section>
@@ -65,10 +60,10 @@ export default function Landing() {
         <div className="steps">{[['01','Create an account','Sign up to access your dashboard.'],['02','Set up a workspace','Create a coding room for your project.'],['03','Build as a team','Invite collaborators and work together.']].map(([n,t,d]) => <article key={n}><span>{n}</span><h3>{t}</h3><p>{d}</p></article>)}</div>
       </section>
       <section id="stack" className="land-section wrap"><div className="section-head"><span className="section-kicker">TECHNOLOGY</span><h2>Built with familiar tools</h2></div><div className="stack">{['React','Node.js','MongoDB','Monaco','Yjs','Socket.IO'].map(t => <span key={t}>{t}</span>)}</div><p className="stack-note">Planned languages include JavaScript, Python, C, C++ and Java.</p></section>
-      <section className="wrap"><div className="cta"><div><h2>Ready to get started?</h2><p>Create your CodeCollab AI account.</p></div><Link className="land-btn primary" to="/register">Get started <Icon name="arrow" size={17}/></Link></div></section>
+      <section className="wrap"><div className="cta"><div><h2>Ready to get started?</h2><p>{user ? "Open your coding dashboard." : "Create your CodeCollab AI account."}</p></div><Link className="land-btn primary" to={user ? "/dashboard" : "/register"}>Get started <Icon name="arrow" size={17}/></Link></div></section>
     </main>
-    <footer className="wrap land-footer"><Link to="/" className="brand"><span className="brand-icon"><Icon name="mark" size={18}/></span>CodeCollab AI</Link><span>Code Together. Build Together.</span><Link to="/login">Log in</Link></footer>
-  </div>;
+</div>;
 }
+
 
 

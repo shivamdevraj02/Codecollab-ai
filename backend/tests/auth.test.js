@@ -2,6 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert';
 import { createApp } from '../src/app.js';
 process.env.FRONTEND_URL = 'http://web';
+
+
+
 test('validation, protection and origin checks', async t => {
   const s = createApp().listen(0); t.after(() => s.close());
   const url = `http://localhost:${s.address().port}/api/auth`;

@@ -1,0 +1,48 @@
+.site-shell{min-height:100vh;display:flex;flex-direction:column;background:#0b0b11;color:#f4f3ff;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.site-container{width:min(1240px,calc(100% - 80px));margin-inline:auto}
+.site-header,.site-footer{background:#0e0e16;border-color:#292938}
+.site-header{border-bottom:1px solid #292938;position:relative;z-index:2}
+.site-nav,.site-brand,.site-links,.site-actions,.site-footer-inner,.site-footer nav,.site-button{display:flex;align-items:center}
+.site-nav{min-height:78px;justify-content:space-between;gap:20px}
+.site-brand{gap:10px;font-weight:750;letter-spacing:-.055em;font-size:21px;color:#f4f3ff;text-decoration:none;white-space:nowrap}
+.site-brand b{color:#a99bff}
+.site-mark{width:36px;height:36px;display:grid;place-items:center;background:linear-gradient(135deg,#8054f5,#366df5);border-radius:10px;color:white;flex-shrink:0}
+.site-mark svg{width:22px;height:22px}
+.site-links,.site-actions,.site-footer nav{gap:24px}
+.site-links a,.site-actions>a:not(.site-button),.site-footer nav a{font-size:14px;color:#b9b8ca;text-decoration:none}
+.site-links a:hover,.site-actions a:hover,.site-footer a:hover{color:white}
+.site-button{justify-content:center;gap:8px;border-radius:10px;border:1px solid #38364b;background:#191924;color:#e8e5f9;padding:10px 16px;font-size:14px;font-weight:650;text-decoration:none;cursor:pointer;white-space:nowrap}
+.site-primary{background:linear-gradient(115deg,#7954eb,#4269ee);border-color:transparent;color:white!important}
+.site-button:hover{filter:brightness(1.12)}
+.site-content{flex:1;min-width:0}
+.site-footer{border-top:1px solid #292938}
+.site-footer-inner{justify-content:space-between;gap:18px;min-height:78px;color:#9695aa;font-size:13px;flex-wrap:wrap;padding-block:16px}
+.site-footer .site-brand{font-size:17px}.site-footer .site-mark{width:29px;height:29px}.site-footer .site-mark svg{width:18px;height:18px}
+.site-footer nav{gap:16px}
+.auth-page{display:grid;place-items:center;padding:52px 20px;min-height:calc(100vh - 158px);background:radial-gradient(ellipse at 50% 20%,#2a204844,transparent 55%)}
+.auth-card{width:min(430px,100%);padding:30px;border:1px solid #303041;border-radius:18px;background:#15151f;box-shadow:0 20px 55px #0004}
+.auth-card h1,.dashboard-page h1{font-size:clamp(26px,3vw,36px);letter-spacing:-.045em;font-weight:730;line-height:1.2}
+.auth-card .auth-description,.dashboard-page .muted{color:#aaa9c0;line-height:1.6;font-size:15px}
+.auth-card .auth-description{margin:8px 0 24px}
+.auth-card label{color:#c4c2d4}
+.auth-card .field{background:#101018;border-color:#37364b;color:#f4f3ff;padding:11px 12px}
+.auth-card .field:focus{outline:2px solid #8d76f5;outline-offset:1px}
+.auth-card .auth-link{color:#b6a6ff}
+.dashboard-page{width:min(1100px,calc(100% - 48px));margin:auto;padding:52px 0 70px;min-height:calc(100vh - 158px)}
+.dash-kicker{font-size:11px;letter-spacing:.15em;font-weight:750;color:#a592ff;margin-bottom:10px}
+.dash-intro{margin:10px 0 30px}
+.dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.dash-card{border:1px solid #303041;border-radius:15px;background:#15151f;padding:24px}
+.dash-card h2{font-size:20px;font-weight:650;margin-bottom:8px;letter-spacing:-.025em}
+.dash-card .site-button{display:inline-flex;margin-top:20px}
+.dash-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#29213f;color:#b8a7ff;font-size:21px;margin-bottom:18px}
+.site-shell .landing .hero{padding-block:80px}
+@media(max-width:850px){.site-container{width:calc(100% - 40px)}.site-links,.site-actions{gap:12px}.site-links a,.site-actions>a:not(.site-button){font-size:13px}}
+@media(max-width:700px){.site-nav{flex-wrap:wrap;gap:10px;padding-block:12px}.site-links{order:3;width:100%;justify-content:center;border-top:1px solid #292938;padding-top:10px}.site-brand{font-size:17px}.site-mark{width:30px;height:30px}.site-button{padding:8px 10px;font-size:12px}.site-footer-inner{justify-content:center;text-align:center}.dash-grid{grid-template-columns:1fr}.auth-card{padding:22px}.site-container{width:calc(100% - 28px)}}
+
+
+.site-content .workspace{min-height:calc(100vh - 156px)}
+.site-content .ws-main{min-height:calc(100vh - 214px)}
+.site-content .workspace .ws-top{background:#171722}
+.site-content .workspace-light .ws-top{background:var(--panel)}
+
